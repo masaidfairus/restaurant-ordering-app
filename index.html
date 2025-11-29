@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Restaurant Ordering App</title>
+        <link rel="stylesheet" href="index.css">
+    </head>
+    <body>
+        <header>
+            <h1>Dean's Dinner</h1>
+            <p>The best burgers and pizzas in town.</p>
+        </header>
+        <main>
+            <div id="food-list">
+            </div>
+            <div id="discount-section" class="discount-section">
+                <label for="food-discount">Do you wanna use your 20% discount?</label>
+                <input type="checkbox" id="food-discount">
+            </div>
+            <div id="order-message" class="none complete-message">
+            </div>
+            <div class="checkout-section">
+                <h2>Your order</h2>
+                <div id="order-list" class="order-list"></div>
+                <div class="divider"></div>
+                <div class="order-item">
+                    <div class="order-name">
+                        <h3>Total Price:</h3>
+                    </div>
+                    <p id="total-order-price"></p>
+                </div>
+                <button id="order-btn" type="button"
+                    class="checkout-btn">Complete Order</button>
+            </div>
+            <div id="payment-modal" class="none black-background">
+                <form class="payment-modal">
+                    <h3>Enter card details</h3>
+                    <input type="text" name="name" id="name"
+                        class="checkout-input"
+                        placeholder="Enter your name" required>
+                    <input type="number" name="card-number" id="card-number"
+                        class="checkout-input"
+                        placeholder="Enter your number" minlength="18"
+                        maxlength="18" required>
+                    <input type="number" name="cvv-number" id="cvv-number"
+                        class="checkout-input"
+                        placeholder="Enter your CVV" required>
+                    <button id="checkout-btn" type="button"
+                        class="checkout-btn">Pay</button>
+                </form>
+            </div>
+        </main>
+        <script type="module" src="index.js"></script>
+    </body>
+</html>
